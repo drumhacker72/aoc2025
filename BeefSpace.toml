@@ -1,0 +1,16 @@
+FileVersion = 1
+
+[Projects]
+Day1 = { Path = "Day1" }
+Day2 = { Path = "Day2" }
+Day3 = { Path = "Day3" }
+Day4 = { Path = "Day4" }
+Day5 = { Path = "Day5" }
+Day6 = { Path = "Day6" }
+Day7 = { Path = "Day7" }
+Day8 = { Path = "Day8" }
+Day9 = { Path = "Day9" }
+Day11 = { Path = "Day11" }
+
+[Workspace]
+StartupProject = "Day11"

@@ -1,0 +1,5 @@
+FileVersion = 1
+
+[Project]
+Name = "Day9"
+StartupObject = "AoC2025.Day9.Program"
